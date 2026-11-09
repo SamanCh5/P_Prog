@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\1 ann\u00E9e\\Trimestre 2\\P_Prog\\JeuDeShadi_PisteBleue_ELEVE\\JeuDeShadi_PisteBleue_ELEVE\\JeuDeShadi_PisteBleue_FINAL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{29FACA6B-5544-D9BE-8D5C-08CCFCCEAAA5}|JeuDeShadi.csproj|d:\\1 ann\u00E9e\\trimestre 2\\p_prog\\jeudeshadi_pistebleue_eleve\\jeudeshadi_pistebleue_eleve\\jeudeshadi_pistebleue_final\\game1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29FACA6B-5544-D9BE-8D5C-08CCFCCEAAA5}|JeuDeShadi.csproj|solutionrelative:game1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29FACA6B-5544-D9BE-8D5C-08CCFCCEAAA5}|JeuDeShadi.csproj|d:\\1 ann\u00E9e\\trimestre 2\\p_prog\\jeudeshadi_pistebleue_eleve\\jeudeshadi_pistebleue_eleve\\jeudeshadi_pistebleue_final\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29FACA6B-5544-D9BE-8D5C-08CCFCCEAAA5}|JeuDeShadi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Game1.cs",
+              "DocumentMoniker": "D:\\1 ann\u00E9e\\Trimestre 2\\P_Prog\\JeuDeShadi_PisteBleue_ELEVE\\JeuDeShadi_PisteBleue_ELEVE\\JeuDeShadi_PisteBleue_FINAL\\Game1.cs",
+              "RelativeDocumentMoniker": "Game1.cs",
+              "ToolTip": "D:\\1 ann\u00E9e\\Trimestre 2\\P_Prog\\JeuDeShadi_PisteBleue_ELEVE\\JeuDeShadi_PisteBleue_ELEVE\\JeuDeShadi_PisteBleue_FINAL\\Game1.cs",
+              "RelativeToolTip": "Game1.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAmwMsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T23:00:25.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\1 ann\u00E9e\\Trimestre 2\\P_Prog\\JeuDeShadi_PisteBleue_ELEVE\\JeuDeShadi_PisteBleue_ELEVE\\JeuDeShadi_PisteBleue_FINAL\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\1 ann\u00E9e\\Trimestre 2\\P_Prog\\JeuDeShadi_PisteBleue_ELEVE\\JeuDeShadi_PisteBleue_ELEVE\\JeuDeShadi_PisteBleue_FINAL\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T23:00:18.491Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
