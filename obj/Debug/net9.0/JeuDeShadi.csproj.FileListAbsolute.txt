@@ -64,3 +64,37 @@ D:\1 année\Trimestre 2\P_Prog\JeuDeShadi_PisteBleue_ELEVE\JeuDeShadi_PisteBleue
 D:\1 année\Trimestre 2\P_Prog\JeuDeShadi_PisteBleue_ELEVE\JeuDeShadi_PisteBleue_ELEVE\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.pdb
 D:\1 année\Trimestre 2\P_Prog\JeuDeShadi_PisteBleue_ELEVE\JeuDeShadi_PisteBleue_ELEVE\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.genruntimeconfig.cache
 D:\1 année\Trimestre 2\P_Prog\JeuDeShadi_PisteBleue_ELEVE\JeuDeShadi_PisteBleue_ELEVE\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\ref\JeuDeShadi.dll
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\mgcb.tool.restore
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.dll
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\refint\JeuDeShadi.dll
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.pdb
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\JeuDeShadi.exe
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\JeuDeShadi.deps.json
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\JeuDeShadi.runtimeconfig.json
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\JeuDeShadi.dll
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\JeuDeShadi.pdb
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\MonoGame.Framework.dll
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\NVorbis.dll
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\runtimes\android-arm\native\libopenal.so
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\runtimes\android-arm64\native\libopenal.so
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\runtimes\android-x64\native\libopenal.so
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\runtimes\android-x86\native\libopenal.so
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\runtimes\ios-arm64\native\libopenal.a
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\runtimes\iossimulator-arm64\native\libopenal.a
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\runtimes\iossimulator-x64\native\libopenal.a
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\runtimes\linux-arm64\native\libopenal.so
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\runtimes\linux-x64\native\libopenal.so
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\runtimes\osx\native\libopenal.dylib
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\runtimes\win-x64\native\openal.dll
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\runtimes\osx\native\libSDL2-2.0.0.dylib
+C:\Users\pv26rmm\Documents\P_Prog\bin\Debug\net9.0\runtimes\win-x64\native\SDL2.dll
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.csproj.AssemblyReference.cache
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.AssemblyInfoInputs.cache
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.AssemblyInfo.cs
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.csproj.CoreCompileInputs.cache
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.sourcelink.json
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.csproj.Up2Date
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.genruntimeconfig.cache
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\ref\JeuDeShadi.dll

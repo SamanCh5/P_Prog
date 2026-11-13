@@ -260,8 +260,17 @@ namespace JeuDeShadi
             // Lorsqu'une case contient un pion de joueurCourant :
             // - appelez MarquerPionTrouvePourTest(x, y) ;
             // - appelez GenererCoupsPourPion(x, y).
-
-
+            for (int i = 0; i < TailleGrille; i++)
+            {
+                for (int j = 0; j < TailleGrille; j++)
+                {
+                    if (plateauDeJeu[i,j] == joueurCourant)
+                    {
+                        MarquerPionTrouvePourTest(i, j);
+                        GenererCoupsPourPion(i, j);
+                    }
+                }
+            }
             TerminerRechercheCoups();
         }
 
@@ -310,8 +319,11 @@ namespace JeuDeShadi
             // - les coordonnées à calculer ;
             // - l'ordre des vérifications ;
             // - la boucle et les conditions nécessaires.
-
-
+            for (int i = 0;i < decalagesX.Length; i++)
+            {
+                int xMilieu = x + decalagesX[i];
+            }
+                
             // Pour une prise, le pion peut sauter vers l'avant ou vers l'arrière.
             int[] directionsY = { avant, -avant };
 
