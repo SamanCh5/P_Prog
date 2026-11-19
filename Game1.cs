@@ -322,18 +322,18 @@ namespace JeuDeShadi
             // - la boucle et les conditions nécessaires.
             for (int i = 0; i < decalagesX.Length; i++)
             {
-                int horizontal = x + decalagesX[i];
-                int vertical = y + avant;
+                int xArrivee = x + decalagesX[i];
+                int yArrivee = y + avant;
 
-                if (horizontal >= 0 && horizontal < plateauDeJeu.GetLength(0) && vertical >= 0 && vertical < plateauDeJeu.GetLength(1))
+                if (DansLesLimites(xArrivee, yArrivee))
                 {
-                    if (plateauDeJeu[horizontal, vertical] == VIDE)
+                    if (plateauDeJeu[xArrivee, yArrivee] == VIDE)
                     {
-                        AjouterDeplacement(x,y, horizontal, vertical);
+                        AjouterDeplacement(x, y, xArrivee, yArrivee);
                     }
                 }
             }
-    
+
             // Pour une prise, le pion peut sauter vers l'avant ou vers l'arrière.
             int[] directionsY = { avant, -avant };
 
@@ -352,14 +352,18 @@ namespace JeuDeShadi
             {
                 for (int j = 0; j < directionsY.Length; j++)
                 {
+                    // Calcul de la case intermédiaire
                     int milieuX = x + decalagesX[i];
                     int milieuY = y + directionsY[j];
 
+                    // Calcul de la case d'arrivée
                     int destinationX = x + 2 * decalagesX[i];
                     int destinationY = y + 2 * directionsY[j];
 
+                    // Vérifier que les deux cases existent
                     if (DansLesLimites(milieuX, milieuY) && DansLesLimites(destinationX, destinationY))
                     {
+                        // Vérifier qu'il y a un adversaire au milieu et que la destination est vide
                         if (EstUnAdversaire(milieuX, milieuY, couleurPion) && plateauDeJeu[destinationX, destinationY] == VIDE)
                         {
                             AjouterPrise(x, y, destinationX, destinationY);
@@ -367,7 +371,7 @@ namespace JeuDeShadi
                     }
                 }
             }
-
+        }
         /// <summary>
         /// ÉTAPE 6 - AUTONOMIE ACCOMPAGNÉE
         /// Applique au plateau le coup choisi par le joueur.
@@ -406,6 +410,42 @@ namespace JeuDeShadi
             // - sinon appeler TerminerTour(couleurPion).
             //
             // À vous de déterminer l'ordre des traitements et les calculs utiles.
+
+            {
+                // Mémoriser la couleur du pion avant de modifier le plateau
+                int couleurPion = plateauDeJeu[xDepart, yDepart];
+
+                // Vider la case de départ
+                plateauDeJeu[xDepart, yDepart] = VIDE;
+
+                // Placer le pion sur la case d'arrivée
+                plateauDeJeu[xArrivee, yArrivee] = couleurPion;
+
+                // Supprimer le pion adverse si c'est une prise
+                if (estUnePrise)
+                {
+                    int milieuX = (xDepart + xArrivee) / 2;
+                    int milieuY = (yDepart + yArrivee) / 2;
+
+                    plateauDeJeu[milieuX, milieuY] = VIDE;
+                }
+
+                // Vérifier si le pion a atteint la rangée adverse
+                if (couleurPion == BLANC && yArrivee == 0)
+                {
+                    DeclarerVictoire(couleurPion);
+                }
+                else if (couleurPion == NOIR && yArrivee == TailleGrille - 1)
+                {
+                    DeclarerVictoire(couleurPion);
+                }
+                else
+                {
+                    // Si personne n'a gagné, terminer le tour
+                    TerminerTour(couleurPion);
+                }
+            }
+
         }
 
         // =====================================================================
