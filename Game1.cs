@@ -163,14 +163,19 @@ namespace JeuDeShadi
             // 5. Si la ligne est comprise entre 6 et 9, placer un pion BLANC.
             //
             // Exemple de structure attendue :
+            // Parcourir chaque ligne
             for (int i = 0; i < TailleGrille; i++)
             {
+                // parcourir les colonnes
                 for (int j = 0; j < TailleGrille; j++)
                 {
+                    // Vérifier si la case est jouable
                     if ((i + j) % 2 == 0)
                     {
+                        //Si la ligne est comprise entre 0 et 3, placer un pion NOIR
                         if (i >= 0 && i <= 3)
                             plateauDeJeu[j, i] = NOIR;
+                        //Si la ligne est comprise entre 6 et 9, placer un pion BLANC
                         else if (i >= 6 && i <= 9)
                             plateauDeJeu[j, i] = BLANC;
                     }
@@ -192,18 +197,16 @@ namespace JeuDeShadi
         int DirectionAvant(int couleur)
         {
             // TODO ÉLÈVE :
-            // - si couleur vaut BLANC, retourner -1 ;
+            // si couleur vaut BLANC, retourner -1 ;
             if (couleur == BLANC)
             {
                 return -1;
             }
-            // - sinon, retourner +1.
-            else if (couleur == NOIR)
+            // sinon, si c'est noir, retourner +1.
+            else 
             {
                 return +1;
             }   
-            // Utilisez if / else et return.
-            return 0;
         }
 
         /// <summary>
@@ -260,10 +263,14 @@ namespace JeuDeShadi
             // Lorsqu'une case contient un pion de joueurCourant :
             // - appelez MarquerPionTrouvePourTest(x, y) ;
             // - appelez GenererCoupsPourPion(x, y).
-            for(int i = 0; i < TailleGrille; i++)
+
+            // Parcourir toutes les lignes du plateau 
+            for (int i = 0; i < TailleGrille; i++)
             {
+                // Parcourir toutes les colonnes du plateau 
                 for (int j = 0; j < TailleGrille; j++ )
                 {
+                    //Lorsqu'une case contient un pion de joueurCourant
                     if (plateauDeJeu[i, j] == joueurCourant)
                     { 
                         MarquerPionTrouvePourTest(i,j);
@@ -320,13 +327,19 @@ namespace JeuDeShadi
             // - les coordonnées à calculer ;
             // - l'ordre des vérifications ;
             // - la boucle et les conditions nécessaires.
+
+            //Pour chaque direction horizontale, déterminez si une destination
+            // valide et libre existe
             for (int i = 0; i < decalagesX.Length; i++)
             {
+                // calcul des coordonnées d'arrivée
                 int xArrivee = x + decalagesX[i];
                 int yArrivee = y + avant;
 
+                // si la position est dans les limites 
                 if (DansLesLimites(xArrivee, yArrivee))
                 {
+                    // si la case est vide 
                     if (plateauDeJeu[xArrivee, yArrivee] == VIDE)
                     {
                         AjouterDeplacement(x, y, xArrivee, yArrivee);
@@ -412,7 +425,7 @@ namespace JeuDeShadi
             // À vous de déterminer l'ordre des traitements et les calculs utiles.
 
             {
-                // Mémoriser la couleur du pion avant de modifier le plateau
+                // Conserver la couleur du pion avant de modifier sa case de départ
                 int couleurPion = plateauDeJeu[xDepart, yDepart];
 
                 // Vider la case de départ
@@ -439,9 +452,9 @@ namespace JeuDeShadi
                 {
                     DeclarerVictoire(couleurPion);
                 }
+                // Si personne n'a gagné, terminer le tour
                 else
                 {
-                    // Si personne n'a gagné, terminer le tour
                     TerminerTour(couleurPion);
                 }
             }

@@ -64,3 +64,13 @@ D:\1 année\Trimestre 2\P_Prog\JeuDeShadi_PisteBleue_ELEVE\JeuDeShadi_PisteBleue
 D:\1 année\Trimestre 2\P_Prog\JeuDeShadi_PisteBleue_ELEVE\JeuDeShadi_PisteBleue_ELEVE\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.pdb
 D:\1 année\Trimestre 2\P_Prog\JeuDeShadi_PisteBleue_ELEVE\JeuDeShadi_PisteBleue_ELEVE\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\JeuDeShadi.genruntimeconfig.cache
 D:\1 année\Trimestre 2\P_Prog\JeuDeShadi_PisteBleue_ELEVE\JeuDeShadi_PisteBleue_ELEVE\JeuDeShadi_PisteBleue_FINAL\obj\Debug\net9.0\ref\JeuDeShadi.dll
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\mgcb.tool.restore
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.csproj.AssemblyReference.cache
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.AssemblyInfoInputs.cache
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.AssemblyInfo.cs
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.csproj.CoreCompileInputs.cache
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.sourcelink.json
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.dll
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\refint\JeuDeShadi.dll
+C:\Users\pv26rmm\Documents\P_Prog\obj\Debug\net9.0\JeuDeShadi.pdb
